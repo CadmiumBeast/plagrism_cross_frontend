@@ -46,7 +46,7 @@ interface FileMatchesResponse {
 // ---------------------------------------------------------------------------
 // Constants
 // ---------------------------------------------------------------------------
-const API = "https://plagarism-cross-backend.onrender.com";
+const API = "https://crossplag.dev";
 // const API = process.env.NEXT_PUBLIC_API_URL;
 
 // One stable colour per student — assigned on first sight, consistent forever.
