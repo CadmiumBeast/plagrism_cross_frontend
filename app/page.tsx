@@ -46,7 +46,7 @@ interface FileMatchesResponse {
 // ---------------------------------------------------------------------------
 // Constants
 // ---------------------------------------------------------------------------
-const API = "https://pl-30cf0452914847ef8924240f5ed98f14.ecs.ap-southeast-1.on.aws/";
+const API = "https://pl-30cf0452914847ef8924240f5ed98f14.ecs.ap-southeast-1.on.aws";
 // const API = process.env.NEXT_PUBLIC_API_URL;
 
 // One stable colour per student — assigned on first sight, consistent forever.
